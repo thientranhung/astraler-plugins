@@ -13,7 +13,7 @@ Install either or both. `astraler-document` reads company standards through `ast
 | Plugin | Repo | What it does |
 |---|---|---|
 | `astraler-knowledge` | `thientranhung/astraler-knowledge-plugin` (`plugins/astraler-knowledge`) | Ask Astraler knowledge, build a project's knowledge, pack batches |
-| `astraler-document` | `thientranhung/astraler-document-plugin` (`plugins/astraler-document`) | Write documentation by reader role (backend, design) from the project's sources, bilingual docs site, check harness |
+| `astraler-document` | `thientranhung/astraler-document-plugin` (`plugins/astraler-document`) | Write documentation by reader role (backend, design, mobile dev) from the project's sources, bilingual docs site, check harness |
 
 The repos are private: installing needs a GitHub account with access (`gh auth login`).
 When a plugin's version changes, change it here too. Each plugin's session edits only its own entry and row.
