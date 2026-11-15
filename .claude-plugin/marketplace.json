@@ -1,0 +1,23 @@
+{
+  "name": "astraler-plugins",
+  "owner": {
+    "name": "Astraler Technology"
+  },
+  "metadata": {
+    "description": "Astraler's Claude Code plugins, in one marketplace. Each plugin lives in its own repo."
+  },
+  "plugins": [
+    {
+      "name": "astraler-knowledge",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thientranhung/astraler-knowledge-plugin.git",
+        "path": "plugins/astraler-knowledge"
+      },
+      "description": "Ask Astraler knowledge (knowledge.astraler.com) from any project, build a project's knowledge/ folder with section-level citations, and pack batches for the knowledge admin to upload.",
+      "version": "0.2.0",
+      "category": "productivity",
+      "keywords": ["knowledge", "search", "mcp", "astraler"]
+    }
+  ]
+}
