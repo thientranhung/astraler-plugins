@@ -39,7 +39,7 @@
         "path": "plugins/astra-mobile-method"
       },
       "description": "Astraler's method for mobile Product Managers: guide by app stage, discovery, triage, strategy, business case, personas, bets, PRD, experiments, sprint, ASO, reviews, release notes, metrics. Documents follow the CPO's standards and are filed into the app's Confluence space. Needs astraler-knowledge (installed with it).",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "category": "product-management",
       "keywords": ["mobile", "product-manager", "prd", "bets", "experiments", "amplitude", "aso"]
     }
