@@ -42,6 +42,18 @@
       "version": "3.0.1",
       "category": "product-management",
       "keywords": ["mobile", "product-manager", "prd", "bets", "experiments", "amplitude", "aso"]
+    },
+    {
+      "name": "astra-crew",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/thientranhung/astra-crew-plugin.git",
+        "path": "plugins/astra-crew"
+      },
+      "description": "Owner-invoked read-only advisory roles for software design and review (architect, security, ux-designer) and a peer Agent Team party skill. Separate from the Astragentic delivery harness; never auto-spawned by pipeline roles.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["architect", "security", "ux", "advisory", "party-mode", "astraler"]
     }
   ]
 }
