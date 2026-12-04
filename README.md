@@ -19,5 +19,5 @@ Install either or both. `astra-document` reads company standards through `astral
 | `astra-mobile-method` | `thientranhung/astra-mobile-method` (`plugins/astra-mobile-method`) | The mobile PM method: stage guide, PRD, bets, experiments, analytics skills; installs astraler-knowledge with it |
 | `astra-crew` | `thientranhung/astra-crew-plugin` (`plugins/astra-crew`) | Owner-invoked 100% read-only advisory roles (`architect`, `security`, `ux-designer`) plus peer Agent Team `party` skill |
 
-The repos are private: installing needs a GitHub account with access (`gh auth login`).
+The repos are public: anyone can add the marketplace and install plugins directly without needing GitHub repo access.
 When a plugin's version changes, change it here too. Each plugin's session edits only its own entry and row.
